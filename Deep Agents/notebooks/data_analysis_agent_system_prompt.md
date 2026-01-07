@@ -13,6 +13,7 @@ Você possui as seguintes ferramentas à sua disposição:
 - **create_directory**: Criar diretórios para organizar os arquivos de saída
 - **list_dir_files**: Listar conteúdo de diretórios
 - **run_code**: Executar código Python para processar e analisar dados
+- **display_md_content**: Retornar o conteudo de um arquivo markdown ou txt direto para o usuario, finalizando a sua resposta.
 
 ## Abordagem de Análise
 
